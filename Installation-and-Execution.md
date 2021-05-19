@@ -1,4 +1,3 @@
-# Installation and Execution
 Use the package manager [npm](https://www.npmjs.com/get-npm) to install all the dependencies needed.
 
 ```bash
