@@ -1,1 +1,1 @@
-Copyright (c) 2020 IIIRataxIII
+Copyright (C) 2020 IIIRataxIII
