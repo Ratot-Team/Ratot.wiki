@@ -18,3 +18,6 @@
 
 ### $my ping
 * Say the value of your ping (kind of... is a little bit complicated xD)
+
+### $prefix \<prefix\> (or $p \<prefix\>)
+* Change the prefix for the bot commands.
