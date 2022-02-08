@@ -1,1 +1,1 @@
-Copyright (C) 2020 IIIRataxIII
+Copyright (C) 2020-2022 Captain Ratax
